@@ -1,0 +1,43 @@
+database 02/11/2026
+
+
+
+
+
+			add
+			
+					syn: alter table tableName add column_name constraint_keys;
+			modify 
+			
+					syn: alter table table_Name modify column_name constraint_keys; // we can change datatype and constraint 
+			change 
+			rename
+			drop 
+			rename to
+			add constraint(primary key, foreign key,check, unique)
+			drop foreign key
+			set default 
+			drop primary key;
+			
+			
+function 
+
+		2 types
+			single row
+			multi row
+			
+			
+		
+		multi row
+				
+				count()
+				sum()
+				avg()
+				min()
+				max()
+				
+
+
+
+		
+			

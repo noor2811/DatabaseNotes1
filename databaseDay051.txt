@@ -1,0 +1,28 @@
+DataBase05  05-11-2026
+
+
+Join
+
+
+			to get multiple related data from various tables ,
+			
+			
+			types 
+			
+					inner Join
+					full Join 
+					self Join
+					right join 
+					left join
+					cross join
+					
+					inner join -return matching column
+					
+					right join
+					left join
+					full join we cant use full join in mysql but we can stimulate it by using union key word
+					self join 
+					
+					
+							select * from employee e1 inner join  employee e2 on e1.manager_id=e2.emp_id;
+					

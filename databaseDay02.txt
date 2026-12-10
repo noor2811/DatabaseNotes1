@@ -1,0 +1,76 @@
+
+
+Data base Constraint
+
+
+to set the condition for data to insert;
+
+
+ - to avoid duplicate entry  ;
+ 
+ 
+ primary key  - unique  row identifier;
+ unique- prevent duplicate values;
+ not null-mandatory valules
+ default - auto value if not provided;
+ Auto-Increment - Auto-generated numbers;
+ 
+ 
+ only one primary key per table
+ 
+ 
+ we need to give data to the column which is primary key;
+ 
+ syntax 
+ 
+ CREATE TABLE TABLE_NAME(COLUMN1  DATATYPE CONSTRAIN_KEY);
+ 
+ ex :
+		create table student(id int primary key,name varcahr(20));
+		
+	
+	
+	
+// desc tableName;
+		it describe the table columns details
+		
+		
+		
+	unique:
+			
+			it allows null value 
+			unique values ;
+			
+			
+	Not Null-
+	
+				cannot insert null values;
+				
+				
+	default 
+	
+				if we need insert some default value
+				
+				syntax
+				
+					create table order(stataus varchar(20) default "pending",price int);
+						
+						
+						
+	check :
+	
+	     we can add condition
+		 
+	auto_increment
+	
+				once we declare auto_increment to a field after closing bracket we need to define intial value for increment
+				
+					syntax 
+					
+					
+					create table tableName(id int auto_increment) auto_increment 251;
+					// it will start the id from 251;
+					
+			
+ 
+ 

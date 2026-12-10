@@ -1,0 +1,19 @@
+spring 
+
+			- comprehensive fram work which provide support for building robust and scalable enterprises application
+			
+			-
+			
+			maven project structure 
+			
+			my-app/
+├── pom.xml
+├── src/
+│   ├── main/
+│   │   ├── java/        → Application source code
+│   │   ├── resources/   → Config files, properties, XML, etc.
+│   └── test/
+│       ├── java/        → Unit & integration tests
+│       ├── resources/   → Test resources
+└── target/              → Build output (compiled classes, JAR/WAR)
+

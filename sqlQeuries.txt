@@ -1,0 +1,68 @@
+1. Display all employee details.
+2. Display only employee name, salary and city.
+3. Find employees whose salary is greater than 40,000.
+4. Find employees whose salary is between 25,000 and 50,000.
+5. Find employees who belong to Chennai.
+6. Find employees who do not belong to Coimbatore.
+7. Find employees whose names start with 'A'.
+8. Find employees whose names end with 'n'.
+9. Find employees whose phone number starts with '9'.
+10. Display employees in descending order of salary.
+Level 2 – NULL, IN, BETWEEN and LIKE
+11. Find employees who don't receive any commission (NULL).
+12. Find employees whose commission is greater than zero.
+13. Find employees whose city is either Chennai, Coimbatore or Bangalore.
+14. Find employees whose salary is NOT between 20,000 and 40,000.
+15. Find employees whose names contain the letter 'a'.
+16. Find employees who have a relieving date (releiving_date IS NOT NULL).
+17. Find employees who are currently working (releiving_date IS NULL).
+18. Find employees whose commission is NULL and salary is greater than 30,000.
+19. Find employees whose city is NULL.
+20. Display employee name and commission. If commission is NULL, display 'No Commission'.
+Level 3 – Aggregate functions
+21. Find the total number of employees.
+22. Find the highest salary.
+23. Find the second-highest salary.
+24. Find the lowest salary.
+25. Find the average salary.
+26. Find the total commission paid to employees.
+27. Find the number of employees in each city.
+28. Find the maximum salary in each city.
+29. Find the average salary of employees who receive commission.
+30. Find cities having more than 3 employees using HAVING.
+Level 4 – Date functions
+31. Find employees who joined in the last 6 months.
+32. Find employees who joined in the current year.
+33. Find employees who joined before 2023.
+34. Find employees who have been working for more than 3 years.
+35. Find employees who left the company in the current year.
+36. Calculate the number of days each employee has worked using DATEDIFF().
+37. Find employees who worked for more than 1,000 days.
+38. Find employees who joined in the month of January.
+39. Find employees who joined on a Sunday.
+40. Display employee name and joining year using YEAR().
+Level 5 – CASE, IF and Advanced queries
+41. Display employee name and salary category:
+- Salary greater than 60,000 → Senior
+- Salary between 30,000 and 60,000 → Mid-Level
+- Salary below 30,000 → Junior
+42. Display employee name and total income (salary + commission). If commission is NULL, consider it as zero.
+43. Display employee name and experience category:
+- More than 5 years → Experienced
+- 2–5 years → Intermediate
+- Less than 2 years → Fresher
+44. Find employees whose salary is greater than the average salary of all employees.
+45. Find employees who receive the highest commission.
+46. Find employees who have the same salary.
+47. Find the employee who joined first.
+48. Find the employee who joined most recently.
+49. Find employees whose salary is greater than the second-highest salary in Chennai.
+50. Find the city with the highest average salary.
+
+Bonus: SQL interview challenges
+These are slightly more challenging.
+51. Find the third-highest salary without using LIMIT.
+52. Find the top 3 highest-paid employees from each city.
+53. Find employees who receive commission but whose commission is greater than 10% of their salary.
+54. Find employees who joined before another employee but receive a higher salary.
+55. Find employees who have worked longer than the average working duration of all employees

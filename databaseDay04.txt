@@ -1,0 +1,42 @@
+Database 04 - 03-11-2026
+
+
+
+Operators
+
+		+ - * / %
+		
+		and or not
+		
+		like in between not between
+		
+Database 05 -04-11-2026
+
+
+			clauses are keywords used in sql statement to define certain task
+			
+			
+			
+			select query structure
+				
+				
+					select - used to select column from table
+					from- from where data need to retreive 
+					where - filters rows based on conditionss
+					
+					group by clauses
+								
+								groups rows with same values(
+								
+					having clauses
+					
+					oreder by 
+					
+							ascending or discending
+							
+					limit
+					offset
+							
+					
+			
+		

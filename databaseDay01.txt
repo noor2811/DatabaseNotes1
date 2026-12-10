@@ -1,0 +1,152 @@
+
+
+Database 
+
+show databases;
+show schemas;
+
+create database dbName;
+create schema dbName;
+
+drop database dbName;
+drop schema dbName; 
+
+
+// these keywords are not case sensitive;
+
+command line 
+-- single line cmd
+/* */ multiline cmd
+
+
+
+to mention which db need to use 
+
+use "use" keywords
+
+create table tablename(field1  datatype of field1, field2 datatype of field2,field3 datatype of field 3 );
+
+
+
+datatype in mysql
+
+int 
+varchar(20);// need to mention length of characters ex. 20 characters 
+//There is no String in mysql; 
+
+float(7,2)// 7 is total digit,and 2 is fraction ex.10000.00 total digits is 7 and fraction 2;
+
+
+show tables ;
+// shows the tables in database
+
+drop table tableName;
+//to delete the table
+
+
+
+select * from employee; // it shows all the column in employee table
+
+select , from -> classes
+
+// to add data to a table
+
+insert into tablename values(1," ",50000);
+insert into tableName (id,username,salary) values(2,"karan",25000.00);
+
+
+
+start transaction;
+rollback;
+
+
+where keywords
+select * from tableName where id=2;
+
+delete from tableName where id=1; // if we use delete keyword we can recover data
+
+
+
+truncate keyword use to delete data and can't recover 
+
+
+// Datatypes is mysql
+
+
+char- stores fixed length  string of length ( Max 255 bytes)
+
+			ex. name char(5);
+			
+varchar - sotres variable length string of length (max 65535 bytes);
+
+SHOW CHARACTER SET;
+
+username varchar(10) character set utf8; // only column will get this characterset;
+
+create databse foreign_sales character set utf8; // entire table will affect by this character set;
+
+
+
+text Data-:
+
+		tinytext     - 255;
+		text         - 65535;
+		mediumtext   - 16,777,215;
+		LongText     - 4,29,49,67,295;
+		
+		
+BLOB data : (Binary Large Object);
+
+		tinyBLob,Blob, mediumBlob,LongBlob;
+		
+		
+Numerical data :
+
+	1.WholeNumbers :
+			tinyint (it is used to store 0's and 1's to represent to boolean datatype since sql doesn't have boolean datatypes);
+			smallint - 100
+			mediumint;-1000
+			int-
+			BigInt  - 18,446,744,073,709,551,615; //above 1000
+			
+	2.decimal Numbers: 
+	
+	 
+			float  it can   store the data in 4 bytes
+			double   it can  to store the data in 8 bytes;
+			DECIMAL -it stores decimal value as STRING; there is no rounding errors;
+			
+			
+ENUM :
+
+		if we know whether the input is either or type we can use ENUM 
+		 ex gender ;// male or female
+		 
+SET 
+
+		stores multiple values 
+		
+		ex 
+			skill set("java","Python","c","c++");
+			
+			
+DATE : 
+
+			formate - 'YYYY=MM-DD';
+			the range - '1000-01-01'  to '9999-12-31';
+			
+			DATE 
+			TIME 
+			DATETIME 
+			TIMESTAMP
+			YEAR
+	
+			
+			
+			
+
+
+
+
+
+
